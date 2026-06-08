@@ -1,26 +1,23 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-lt-blue: #2563eb;
+  --color-lt-blue-dark: #1d4ed8;
+  --color-lt-ink: #0f172a;
+  --color-lt-gray: #64748b;
+  --color-lt-mist: #f1f5f9;
+  --color-lt-line: #e2e8f0;
+  --color-lt-green: #16a34a;
+  --color-lt-green-soft: #dcfce7;
+  --color-lt-amber: #d97706;
+  --color-lt-amber-soft: #fef3c7;
+  --color-lt-red: #dc2626;
+  --color-lt-red-soft: #fee2e2;
+
+  --font-display: var(--font-jakarta), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+:root { --background: #f8fafc; --foreground: #0f172a; }
+* { box-sizing: border-box; }
+body { background: var(--background); color: var(--foreground); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
